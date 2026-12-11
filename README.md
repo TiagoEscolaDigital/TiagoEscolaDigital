@@ -8,9 +8,10 @@
  
 <div align="center">
  
-  <img src="https://skillicons.dev/icons?i=discord,instagram,windows,github,twitch,tiktok,youtube&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=discord,instagram,windows,github,vscode&theme=dark"/>
  
 </div>
+ 
 
 
 ## programas
