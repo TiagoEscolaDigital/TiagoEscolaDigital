@@ -8,6 +8,15 @@
  
 <div align="center">
  
-  <img src="https://skillicons.dev/icons?i=discord,instagram,windows,github,vscode&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=discord,instagram,windows,github,twitch,tiktok,youtube&theme=dark"/>
+ 
+</div>
+
+
+## programas
+
+<div align="center">
+ 
+  <img src="https://skillicons.dev/icons?i=html,css,python,javascript,vscode&theme=dark"/>
  
 </div>
