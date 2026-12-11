@@ -31,8 +31,7 @@
 ## gaming platforms
  
 <div align="center">
- 
-  <img src="https://cdn.simpleicons.org/steam/FFFFFF" width="45" alt="Steam"/>
+ <img src="https://upload.wikimedia.org/wikipedia/commons/8/83/Steam_icon_logo.svg" width="45" alt="Steam"/>
 &nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/epicgames/FFFFFF" width="45" alt="Epic Games"/>
  
