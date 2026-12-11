@@ -8,7 +8,7 @@
  
 <div align="center">
  
-  <img src="https://skillicons.dev/icons?i=discord,instagram,windows,github&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=discord,instagram,windows,github,epicgames&theme=dark"/>
     <img src="https://cdn.simpleicons.org/tiktok/FFFFFF" width="45" alt="TikTok"/>
 &nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/youtube/FF0000" width="45" alt="YouTube"/>
