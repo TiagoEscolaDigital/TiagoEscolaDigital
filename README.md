@@ -20,3 +20,15 @@
   <img src="https://skillicons.dev/icons?i=html,css,python,javascript,vscode&theme=dark"/>
  
 </div>
+
+## social platforms
+ 
+<div align="center">
+ 
+  <img src="https://cdn.simpleicons.org/tiktok/FFFFFF" width="45" alt="TikTok"/>
+&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/youtube/FF0000" width="45" alt="YouTube"/>
+&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/twitch/9146FF" width="45" alt="Twitch"/>
+ 
+</div>
